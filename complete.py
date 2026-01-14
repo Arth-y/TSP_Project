@@ -251,9 +251,9 @@ def generer_rapport(df):
 if __name__ == "__main__":
     
     FICHIERS = [
-        'burma14.tsp',
-        'eil51.tsp', 
-        'kroA100.tsp',
+        'tsplib-master/burma14.tsp',
+        'tsplib-master/eil51.tsp', 
+        'tsplib-master/kroA100.tsp',
     ]
     
     TEMPS_LIMITE = 60
